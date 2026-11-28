@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-tool-iconv-lite-decoder",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "private": false,
     "description": "A library that wraps iconv-lite to decode text in the legacy encodings that the browser's TextDecoder cannot read, such as the DOS and Mac code pages.",
     "license": "MIT",
