@@ -5,6 +5,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![CI](https://github.com/dpuse/dpuse-tool-iconv-lite-decoder/actions/workflows/ci.yml/badge.svg)](https://github.com/dpuse/dpuse-tool-iconv-lite-decoder/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/dpuse/dpuse-tool-iconv-lite-decoder/actions/workflows/codeql.yml/badge.svg)](https://github.com/dpuse/dpuse-tool-iconv-lite-decoder/security/code-scanning)
+![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdpuse%2Fdpuse-tool-iconv-lite-decoder%2Fmain%2Fcode-health-reports%2Fvitest%2Fbadge.json)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dpuse_dpuse-tool-iconv-lite-decoder&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dpuse_dpuse-tool-iconv-lite-decoder)
 [![DPUse version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.dpuse.app%2Fconfigs%2Fdpuse-tool-iconv-lite-decoder&query=%24.data.version&prefix=v&label=DPUse&color=blue)](https://github.com/dpuse/dpuse-tool-iconv-lite-decoder/releases/latest)
 [![npm version](https://img.shields.io/npm/v/@dpuse/dpuse-tool-iconv-lite-decoder?label=npm)](https://www.npmjs.com/package/@dpuse/dpuse-tool-iconv-lite-decoder)
 
@@ -129,7 +131,7 @@ This section is updated each time `npm run document` is run. Settings come from 
 | Check         | Status | What it does                                                                                                                                                                                                                                                                                                                   |
 | :------------ | :----- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Linting       | ✅ On  | [ESLint](https://eslint.org) checks the code for errors and style problems, and the [TypeScript](https://www.typescriptlang.org/) compiler type-checks the whole project. Part of the [CI workflow](https://github.com/dpuse/dpuse-tool-iconv-lite-decoder/actions/workflows/ci.yml) on every push and pull request to `main`. |
-| Code analysis | ❌ Off | [SonarCloud](https://sonarcloud.io) checks every push for bugs, code smells and vulnerabilities.                                                                                                                                                                                                                               |
+| Code analysis | ✅ On  | [SonarCloud](https://sonarcloud.io) checks every push for bugs, code smells and vulnerabilities.                                                                                                                                                                                                                               |
 
 ### Security Analysis
 

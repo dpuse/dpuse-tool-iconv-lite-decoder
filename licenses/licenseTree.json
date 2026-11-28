@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "@dpuse/dpuse-tool-iconv-lite-decoder",
   "dependencies": {
     "@dpuse/dpuse-development": {
