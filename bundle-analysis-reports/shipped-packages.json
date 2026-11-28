@@ -1,0 +1,8 @@
+{
+    "packages": [
+        "@dpuse/dpuse-shared@1.0.259",
+        "iconv-lite@1.0.0-beta.1",
+        "valibot@1.5.0"
+    ],
+    "external": []
+}

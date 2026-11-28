@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-tool-iconv-lite-decoder",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "private": false,
     "description": "A library that wraps iconv-lite to decode text in the legacy encodings that the browser's TextDecoder cannot read, such as the DOS and Mac code pages.",
     "license": "MIT",
@@ -46,7 +46,6 @@
     "prettier": "@dpuse/dpuse-development/prettierrc",
     "allowScripts": {
         "fsevents@2.3.3": true,
-        "unrs-resolver@1.11.1": true,
         "esbuild@0.28.2": true,
         "workerd@1.20261127.1": true
     },
@@ -62,7 +61,7 @@
         "test": "node -e \"import('@dpuse/dpuse-development').then(m => m.testProject())\""
     },
     "dependencies": {
-        "@dpuse/dpuse-shared": "^1.0.258",
+        "@dpuse/dpuse-shared": "^1.0.259",
         "iconv-lite": "1.0.0-beta.1"
     },
     "devDependencies": {
