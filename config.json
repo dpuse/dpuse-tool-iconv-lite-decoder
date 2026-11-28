@@ -1,0 +1,15 @@
+{
+    "id": "dpuse-tool-iconv-lite-decoder",
+    "label": {
+        "en": "DPUse iconv-lite Decoder"
+    },
+    "description": {
+        "en": "The iconv-lite Decoder Tool decodes text in the legacy encodings that the browser cannot read itself, such as the DOS and Mac code pages, UTF-7 and UTF-32. It is loaded only when a file is in one of these encodings, and once however many tools ask for it, so files in the common encodings never download it."
+    },
+    "actionNames": ["constructDecoder"],
+    "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-languages-icon lucide-languages\"><g stroke=\"#3b82f6\"><path d=\"m5 8 6 6\"/><path d=\"m4 14 6-6 2-3\"/><path d=\"M2 5h12\"/><path d=\"M7 2h1\"/></g><g stroke=\"#ca8a04\"><path d=\"m22 22-5-10-5 10\"/><path d=\"M14 18h6\"/></g></svg>",
+    "iconDark": null,
+    "statusId": "releaseCandidate",
+    "typeId": "tool",
+    "version": "1.0.0"
+}

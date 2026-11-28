@@ -1,0 +1,83 @@
+{
+    "name": "@dpuse/dpuse-tool-iconv-lite-decoder",
+    "version": "1.0.0",
+    "private": false,
+    "description": "A library that wraps iconv-lite to decode text in the legacy encodings that the browser's TextDecoder cannot read, such as the DOS and Mac code pages.",
+    "license": "MIT",
+    "author": "Jonathan Terrell <terrell.jm@gmail.com>",
+    "type": "module",
+    "sideEffects": false,
+    "homepage": "https://www.dpuse.app",
+    "bugs": {
+        "url": "https://github.com/dpuse/dpuse-tool-iconv-lite-decoder/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dpuse/dpuse-tool-iconv-lite-decoder.git"
+    },
+    "module": "./dist/dpuse-tool-iconv-lite-decoder.es.js",
+    "types": "./dist/types/src/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/types/src/index.d.ts",
+            "import": "./dist/dpuse-tool-iconv-lite-decoder.es.js"
+        }
+    },
+    "files": [
+        "dist",
+        "!dist/**/*.map"
+    ],
+    "engines": {
+        "node": ">=24",
+        "npm": ">=12"
+    },
+    "devEngines": {
+        "runtime": {
+            "name": "node",
+            "version": ">=24",
+            "onFail": "error"
+        },
+        "packageManager": {
+            "name": "npm",
+            "version": ">=12",
+            "onFail": "error"
+        }
+    },
+    "prettier": "@dpuse/dpuse-development/prettierrc",
+    "allowScripts": {
+        "fsevents@2.3.3": true,
+        "unrs-resolver@1.11.1": true,
+        "esbuild@0.28.2": true,
+        "workerd@1.20261127.1": true
+    },
+    "scripts": {
+        "audit": "node -e \"import('@dpuse/dpuse-development').then(m => m.auditDependencies())\"",
+        "build": "node -e \"import('@dpuse/dpuse-development').then(m => m.buildProject())\"",
+        "check": "node -e \"import('@dpuse/dpuse-development').then(m => m.checkProject())\"",
+        "document": "node -e \"import('@dpuse/dpuse-development').then(m => m.documentProject('MIT'))\"",
+        "format": "node -e \"import('@dpuse/dpuse-development').then(m => m.formatCode())\"",
+        "lint": "node -e \"import('@dpuse/dpuse-development').then(m => m.lintCode())\"",
+        "release": "npm run build && npm run document && npm run sync && node -e \"import('@dpuse/dpuse-development').then(m => m.triggerGitHubRelease())\"",
+        "sync": "node -e \"import('@dpuse/dpuse-development').then(m => m.syncProjectWithGitHub())\"",
+        "test": "node -e \"import('@dpuse/dpuse-development').then(m => m.testProject())\""
+    },
+    "dependencies": {
+        "@dpuse/dpuse-shared": "^1.0.258",
+        "iconv-lite": "1.0.0-beta.1"
+    },
+    "devDependencies": {
+        "@dpuse/dpuse-development": "^1.1.105",
+        "@dpuse/eslint-config-dpuse": "^1.1.110",
+        "@types/node": "^26.6.11",
+        "@types/trusted-types": "^2.0.7",
+        "@vitest/coverage-v8": "^5.1.2",
+        "eslint": "^10.16.0",
+        "prettier": "^3.10.1",
+        "sonda": "^0.14.0",
+        "typescript": "^6.0.3",
+        "vite": "^8.4.0",
+        "vite-plugin-dts": "^5.1.2",
+        "vitest": "^5.1.2",
+        "wrangler": "^4.169.0"
+    }
+}

@@ -1,0 +1,25 @@
+# DPUse iconv-lite Decoder Tool
+
+<!-- OPENING_START -->
+
+<!-- OPENING_END -->
+
+<!-- USAGE_START -->
+
+<!-- USAGE_END -->
+
+<!-- DEPENDENCY_LICENSES_START -->
+
+<!-- DEPENDENCY_LICENSES_END -->
+
+<!-- BUNDLE_START -->
+
+<!-- BUNDLE_END -->
+
+<!-- QUALITY_SECURITY_START -->
+
+<!-- QUALITY_SECURITY_END -->
+
+<!-- CONTRIBUTING_LICENSE_START -->
+
+<!-- CONTRIBUTING_LICENSE_END -->
