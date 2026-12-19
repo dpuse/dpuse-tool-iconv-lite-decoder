@@ -8,6 +8,10 @@ import { ENCODING_TYPE_CONFIG_MAP } from '@dpuse/dpuse-shared';
 import config from '~/config.json';
 import { Tool } from '@/index';
 
+// ── Constants ────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+const REPLACEMENT_CHARACTER = '\u{FFFD}';
+
 // ── Tests ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
 describe('config', () => {
@@ -36,20 +40,20 @@ describe('Tool', () => {
 
             expect(decoder.decode(new Uint8Array([0x41, 0, 0]), { stream: true })).toBe('');
             expect(decoder.decode(new Uint8Array([0, 0x42, 0]), { stream: true })).toBe('A');
-            expect(decoder.decode()).toBe('\u{FFFD}');
+            expect(decoder.decode()).toBe(REPLACEMENT_CHARACTER);
         });
 
         it('starts afresh after a decode that is not streamed', () => {
             const decoder = new Tool().constructDecoder('utf-32-le');
 
-            expect(decoder.decode(new Uint8Array([0x41, 0, 0]))).toBe('\u{FFFD}');
+            expect(decoder.decode(new Uint8Array([0x41, 0, 0]))).toBe(REPLACEMENT_CHARACTER);
             expect(decoder.decode(new Uint8Array([0x42, 0, 0, 0]))).toBe('B');
         });
 
         it('puts a replacement character in place of bytes the encoding cannot read', () => {
             const decoder = new Tool().constructDecoder('cp936');
 
-            expect(decoder.decode(new Uint8Array([0x81]))).toBe('\u{FFFD}');
+            expect(decoder.decode(new Uint8Array([0x81]))).toBe(REPLACEMENT_CHARACTER);
         });
 
         // Fails when the encoding table names an encoding the bundled iconv-lite does not have.
