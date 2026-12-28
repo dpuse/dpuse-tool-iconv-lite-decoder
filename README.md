@@ -21,7 +21,7 @@ Read more in [About DPUse](https://www.dpuse.app/guide/getting-started/what-is-d
 
 ## Introduction
 
-The iconv-lite Decoder Tool decodes text in the legacy encodings that the browser cannot read itself, such as the DOS and Mac code pages, UTF-7 and UTF-32. It is loaded only when a file is in one of these encodings, and once however many tools ask for it, so files in the common encodings never download it.
+The Iconv Decoder Tool decodes text in the legacy encodings that the browser cannot read itself, such as the DOS and Mac code pages, UTF-7 and UTF-32. It is loaded only when a file is in one of these encodings, and once however many tools ask for it, so files in the common encodings never download it.
 
 <!-- OPENING_END -->
 
@@ -67,7 +67,7 @@ License data is updated each time `npm run document` is run, using [CycloneDX](h
 
 The dependency tree below shows how each package in the table above is reached — direct and transitive — along with its installed version, release date, and update status. A package that does not ship itself, such as one whose parts are bundled separately, is left out and what ships beneath it is shown in its place. Packages flagged ❗ have a newer version available; ⚠️ indicates a package that hasn't been updated in the last 6 months or longer. Neither flag necessarily indicates a problem: we let new releases stabilise before upgrading, and some packages are mature and stable (have limited or no dependencies), so they require no active development.
 
-- **[@dpuse/dpuse-shared](https://github.com/dpuse/dpuse-shared)** 1.0.292 — this month: 2026-12-25
+- **[@dpuse/dpuse-shared](https://github.com/dpuse/dpuse-shared)** 1.0.292 — this month: 2026-12-25 → latest: 1.0.301 — this month: 2026-12-27 ❗
     - **[valibot](https://github.com/open-circle/valibot)** 1.6.0 — this month: 2026-12-04
 - **[iconv-lite](https://github.com/pillarjs/iconv-lite)** 1.0.0-beta.1 — 1 mth ago: 2026-11-08
 
