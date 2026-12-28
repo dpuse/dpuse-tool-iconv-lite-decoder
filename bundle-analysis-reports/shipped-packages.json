@@ -1,6 +1,6 @@
 {
     "packages": [
-        "@dpuse/dpuse-shared@1.0.292",
+        "@dpuse/dpuse-shared@1.0.302",
         "iconv-lite@1.0.0-beta.1",
         "valibot@1.6.0"
     ],
