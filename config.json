@@ -1,7 +1,7 @@
 {
     "id": "dpuse-tool-iconv-lite-decoder",
     "label": {
-        "en": "DPUse Iconv Decoder"
+        "en": "Iconv Decoder"
     },
     "description": {
         "en": "The Iconv Decoder Tool decodes text in the legacy encodings that the browser cannot read itself, such as the DOS and Mac code pages, UTF-7 and UTF-32. It is loaded only when a file is in one of these encodings, and once however many tools ask for it, so files in the common encodings never download it."
@@ -13,5 +13,5 @@
     "iconDark": null,
     "statusId": "releaseCandidate",
     "typeId": "tool",
-    "version": "1.0.103"
+    "version": "1.0.104"
 }

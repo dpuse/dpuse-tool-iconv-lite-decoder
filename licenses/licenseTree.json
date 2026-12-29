@@ -1,5 +1,5 @@
 {
-  "version": "1.0.102",
+  "version": "1.0.103",
   "name": "@dpuse/dpuse-tool-iconv-lite-decoder",
   "dependencies": {
     "@dpuse/dpuse-development": {
@@ -125,7 +125,7 @@
           }
         },
         "@dpuse/dpuse-shared": {
-          "version": "1.0.302"
+          "version": "1.0.303"
         },
         "npm-check-updates": {
           "version": "23.1.1",
@@ -201,8 +201,8 @@
       }
     },
     "@dpuse/dpuse-shared": {
-      "version": "1.0.302",
-      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-shared/-/dpuse-shared-1.0.302.tgz",
+      "version": "1.0.303",
+      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-shared/-/dpuse-shared-1.0.303.tgz",
       "overridden": false,
       "dependencies": {
         "file-type": {
@@ -1741,8 +1741,8 @@
       }
     },
     "iconv-lite": {
-      "version": "1.0.0-beta.1",
-      "resolved": "https://registry.npmjs.org/iconv-lite/-/iconv-lite-1.0.0-beta.1.tgz",
+      "version": "1.1.0",
+      "resolved": "https://registry.npmjs.org/iconv-lite/-/iconv-lite-1.1.0.tgz",
       "overridden": false
     },
     "prettier": {

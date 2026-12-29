@@ -1,17 +1,17 @@
 {
-    "@dpuse/dpuse-shared@1.0.302": {
+    "@dpuse/dpuse-shared@1.0.303": {
         "licenses": "MIT",
         "repository": "https://github.com/dpuse/dpuse-shared",
         "publisher": "Jonathan Terrell",
         "path": "node_modules/@dpuse/dpuse-shared",
-        "licenseFile": "downloads/@dpuse/dpuse-shared@1.0.302-LICENSE.txt"
+        "licenseFile": "downloads/@dpuse/dpuse-shared@1.0.303-LICENSE.txt"
     },
-    "iconv-lite@1.0.0-beta.1": {
+    "iconv-lite@1.1.0": {
         "licenses": "MIT",
         "repository": "https://github.com/pillarjs/iconv-lite",
         "publisher": "Alexander Shtuchkin",
         "path": "node_modules/iconv-lite",
-        "licenseFile": "downloads/iconv-lite@1.0.0-beta.1-LICENSE.txt"
+        "licenseFile": "downloads/iconv-lite@1.1.0-LICENSE.txt"
     },
     "valibot@1.6.0": {
         "licenses": "MIT",

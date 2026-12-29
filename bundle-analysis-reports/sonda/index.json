@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.15.0",
-    "generatedAt": "2026-12-28T10:21:00.780Z",
+    "generatedAt": "2026-12-29T10:14:35.132Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -21,8 +21,8 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 11003,
-      "gzip": 619,
+      "uncompressed": 12493,
+      "gzip": 785,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -30,8 +30,8 @@
       "kind": "asset",
       "name": "dist/dpuse-tool-iconv-lite-decoder.es.js",
       "type": "script",
-      "uncompressed": 340324,
-      "gzip": 113665,
+      "uncompressed": 316523,
+      "gzip": 115254,
       "brotli": 0
     },
     {
@@ -46,8 +46,8 @@
       "name": "node_modules/@dpuse/dpuse-shared/dist/dpuse-shared.es.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 23172,
-      "gzip": 4262,
+      "uncompressed": 23184,
+      "gzip": 4661,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -56,15 +56,15 @@
       "name": "node_modules/iconv-lite/dist/backends/web.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4898
+      "uncompressed": 5790
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/backends/web.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2920,
-      "gzip": 1117,
+      "uncompressed": 3218,
+      "gzip": 1268,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -73,15 +73,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/dbcs-codec.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 29617
+      "uncompressed": 38118
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/dbcs-codec.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 12895,
-      "gzip": 3787,
+      "uncompressed": 17212,
+      "gzip": 5385,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -90,15 +90,32 @@
       "name": "node_modules/iconv-lite/dist/encodings/dbcs-data.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3551
+      "uncompressed": 3212
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/dbcs-data.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2292,
-      "gzip": 765,
+      "uncompressed": 2020,
+      "gzip": 807,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/iconv-lite/dist/encodings/eucjp.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 10326
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/iconv-lite/dist/encodings/eucjp.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 4593,
+      "gzip": 1820,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -107,15 +124,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 779
+      "uncompressed": 828
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 170,
-      "gzip": 140,
+      "uncompressed": 176,
+      "gzip": 160,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -124,15 +141,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 8664
+      "uncompressed": 11452
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4208,
-      "gzip": 1284,
+      "uncompressed": 5743,
+      "gzip": 1973,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -141,15 +158,32 @@
       "name": "node_modules/iconv-lite/dist/encodings/iso2022jp.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 12189
+      "uncompressed": 13520
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/iso2022jp.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5714,
-      "gzip": 1905,
+      "uncompressed": 6282,
+      "gzip": 2260,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/iconv-lite/dist/encodings/jis.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 1143
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/iconv-lite/dist/encodings/jis.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 554,
+      "gzip": 338,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -158,15 +192,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/sbcs-codec.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 6589
+      "uncompressed": 10731
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/sbcs-codec.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3164,
-      "gzip": 1132,
+      "uncompressed": 4936,
+      "gzip": 1884,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -175,15 +209,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/sbcs-data-generated.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 33380
+      "uncompressed": 34125
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/sbcs-data-generated.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 29850,
-      "gzip": 7332,
+      "uncompressed": 29852,
+      "gzip": 8009,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -192,15 +226,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/sbcs-data.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4770
+      "uncompressed": 4843
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/sbcs-data.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4155,
-      "gzip": 1642,
+      "uncompressed": 4106,
+      "gzip": 1752,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -217,7 +251,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 17940,
-      "gzip": 12057,
+      "gzip": 13172,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -226,15 +260,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/tables/cp936.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 40710
+      "uncompressed": 29406
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/tables/cp936.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 40732,
-      "gzip": 15255,
+      "uncompressed": 29266,
+      "gzip": 12656,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -243,15 +277,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/tables/cp949.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 34462
+      "uncompressed": 29073
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/tables/cp949.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 34488,
-      "gzip": 12261,
+      "uncompressed": 28972,
+      "gzip": 11789,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -267,25 +301,8 @@
       "name": "node_modules/iconv-lite/dist/encodings/tables/cp950.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 45495,
-      "gzip": 14114,
-      "brotli": 0,
-      "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
-    },
-    {
-      "kind": "filesystem",
-      "name": "node_modules/iconv-lite/dist/encodings/tables/eucjp.js",
-      "type": "script",
-      "format": "esm",
-      "uncompressed": 40556
-    },
-    {
-      "kind": "chunk",
-      "name": "node_modules/iconv-lite/dist/encodings/tables/eucjp.js",
-      "type": "script",
-      "format": "esm",
-      "uncompressed": 40591,
-      "gzip": 13539,
+      "uncompressed": 45508,
+      "gzip": 15430,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -301,8 +318,8 @@
       "name": "node_modules/iconv-lite/dist/encodings/tables/gb18030-ranges.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2732,
-      "gzip": 1079,
+      "uncompressed": 2736,
+      "gzip": 1183,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -318,8 +335,25 @@
       "name": "node_modules/iconv-lite/dist/encodings/tables/gbk-added.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1542,
-      "gzip": 758,
+      "uncompressed": 1536,
+      "gzip": 823,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/iconv-lite/dist/encodings/tables/jis0212.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 12992
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/iconv-lite/dist/encodings/tables/jis0212.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 12992,
+      "gzip": 3652,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -335,8 +369,8 @@
       "name": "node_modules/iconv-lite/dist/encodings/tables/shiftjis.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 29113,
-      "gzip": 10060,
+      "uncompressed": 29123,
+      "gzip": 10996,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -345,15 +379,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/utf16.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4600
+      "uncompressed": 5653
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/utf16.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2705,
-      "gzip": 836,
+      "uncompressed": 3150,
+      "gzip": 1204,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -362,15 +396,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/utf32.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 10172
+      "uncompressed": 11529
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/utf32.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5291,
-      "gzip": 1799,
+      "uncompressed": 5914,
+      "gzip": 2227,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -379,15 +413,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/utf7.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 13639
+      "uncompressed": 15498
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/utf7.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 6704,
-      "gzip": 2310,
+      "uncompressed": 7318,
+      "gzip": 2770,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -396,15 +430,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/vlq-runs.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1349
+      "uncompressed": 2642
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/vlq-runs.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 680,
-      "gzip": 444,
+      "uncompressed": 1212,
+      "gzip": 691,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -413,15 +447,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/whatwg-aliases.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 998
+      "uncompressed": 1107
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/whatwg-aliases.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 834,
-      "gzip": 264,
+      "uncompressed": 923,
+      "gzip": 316,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -430,15 +464,15 @@
       "name": "node_modules/iconv-lite/dist/encodings/windows-codepages.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 662
+      "uncompressed": 690
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/encodings/windows-codepages.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 456,
-      "gzip": 169,
+      "uncompressed": 480,
+      "gzip": 192,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -447,14 +481,48 @@
       "name": "node_modules/iconv-lite/dist/lib/bom-handling.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1528
+      "uncompressed": 1584
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/lib/bom-handling.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 881,
+      "uncompressed": 913,
+      "gzip": 434,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/iconv-lite/dist/lib/conversion.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 5830
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/iconv-lite/dist/lib/conversion.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 2739,
+      "gzip": 1112,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/iconv-lite/dist/lib/decoder-input.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 851
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/iconv-lite/dist/lib/decoder-input.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 738,
       "gzip": 393,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
@@ -464,15 +532,15 @@
       "name": "node_modules/iconv-lite/dist/lib/decoding.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 639
+      "uncompressed": 1843
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/lib/decoding.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 389,
-      "gzip": 253,
+      "uncompressed": 1020,
+      "gzip": 570,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -481,15 +549,15 @@
       "name": "node_modules/iconv-lite/dist/lib/encoding-handler.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5400
+      "uncompressed": 6452
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/lib/encoding-handler.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2774,
-      "gzip": 1093,
+      "uncompressed": 3279,
+      "gzip": 1409,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -498,15 +566,49 @@
       "name": "node_modules/iconv-lite/dist/lib/encoding-registry.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4091
+      "uncompressed": 3984
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/lib/encoding-registry.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2250,
-      "gzip": 823,
+      "uncompressed": 2167,
+      "gzip": 883,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/iconv-lite/dist/lib/encoding.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 1329
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/iconv-lite/dist/lib/encoding.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 842,
+      "gzip": 415,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/iconv-lite/dist/lib/fatal-decoder.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 518
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/iconv-lite/dist/lib/fatal-decoder.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 244,
+      "gzip": 138,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -515,15 +617,15 @@
       "name": "node_modules/iconv-lite/dist/lib/iconv.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 6954
+      "uncompressed": 2936
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/lib/iconv.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3508,
-      "gzip": 1197,
+      "uncompressed": 1639,
+      "gzip": 709,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -532,15 +634,15 @@
       "name": "node_modules/iconv-lite/dist/lib/index-web.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 306
+      "uncompressed": 696
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/lib/index-web.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 282,
-      "gzip": 177,
+      "uncompressed": 246,
+      "gzip": 167,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -556,8 +658,8 @@
       "name": "node_modules/iconv-lite/dist/lib/utils.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 499,
-      "gzip": 293,
+      "uncompressed": 494,
+      "gzip": 317,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -566,15 +668,15 @@
       "name": "node_modules/iconv-lite/dist/lib/web-streams.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1031
+      "uncompressed": 784
     },
     {
       "kind": "chunk",
       "name": "node_modules/iconv-lite/dist/lib/web-streams.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 549,
-      "gzip": 279,
+      "uncompressed": 417,
+      "gzip": 257,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     },
@@ -591,7 +693,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 346,
-      "gzip": 224,
+      "gzip": 246,
       "brotli": 0,
       "parent": "dist/dpuse-tool-iconv-lite-decoder.es.js"
     }
